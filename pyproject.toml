@@ -9,4 +9,5 @@ dependencies = [
     "cased-kit",
     "networkx>=3.5",
     "scipy>=1.16.0",
+    "openai-agents>=0.2.0",
 ]
