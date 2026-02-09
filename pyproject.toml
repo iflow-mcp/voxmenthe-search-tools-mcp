@@ -1,9 +1,9 @@
 [project]
-name = "search-tools"
+name = "iflow-mcp_voxmenthe-search-tools"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
     "mcp[cli]>=1.9.4",
     "cased-kit",
@@ -11,3 +11,6 @@ dependencies = [
     "scipy>=1.16.0",
     "openai-agents>=0.2.0",
 ]
+
+[project.scripts]
+iflow-mcp_voxmenthe-search-tools = "main:main"
